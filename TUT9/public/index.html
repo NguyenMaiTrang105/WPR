@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Finder</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+        background: #f9f9f9;
+      }
+
+      h1 {
+        color: #333;
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        max-width: 300px;
+      }
+
+      button {
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        padding: 8px;
+        cursor: pointer;
+        border-radius: 5px;
+      }
+
+      button:hover {
+        background-color: #45a049;
+      }
+
+      #results {
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🎮 Game Finder</h1>
+
+    <form id="gameForm">
+      <label for="genre">Select Genre:</label>
+      <select id="genre" required>
+        <option value="">-- Choose Genre --</option>
+      </select>
+
+      <label for="year">Enter Year:</label>
+      <input type="number" id="year" placeholder="e.g. 2020" />
+
+      <button type="submit">Show Games</button>
+    </form>
+
+    <div id="results"></div>
+
+    <script src="public.js"></script>
+  </body>
+</html>

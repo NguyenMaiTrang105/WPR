@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <%= title %> <% students.forEach((student)=>{ %>
+    <li>
+      <a href="/student/<%= student.id %>"><%= student.id %></a> - <%=
+      student.name %> - <%= student.age %>
+    </li>
+    <% }) %> <% if(showButton) { %>
+    <button>Add Student</button>
+    <% } %>
+  </body>
+</html>

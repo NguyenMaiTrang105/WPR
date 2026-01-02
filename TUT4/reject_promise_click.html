@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button class="btn">Click if you want to stop</button>
+    <div class="text"></div>
+    <script>
+      const btn = document.querySelector(".btn");
+      const text = document.querySelector(".text");
+      let count = 5;
+      const countdownPromise = new Promise((resolve, reject) => {
+        const idInterval = setInterval(() => {
+          if (count > 0) {
+            text.textContent = `Promise resolved in ${count} seconds`;
+          } else {
+            clearInterval(idInterval);
+            resolve("Promise has resolved");
+          }
+        }, 1000);
+        btn.addEventListener("click", () => {
+          clearInterval(idInterval);
+          reject("Promise has failed to resolve");
+        });
+      });
+      countdownPromise
+        .then((msg) => {
+          text.textContent = msg;
+        })
+        .catch((err) => {
+          text.textContent = err;
+        });
+    </script>
+  </body>
+</html>

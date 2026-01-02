@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Add student</h1>
+    <form action="/add-student" method="POST">
+      <p>
+        <label for="">ID:</label> <br />
+        <input type="text" name="id" value="<%= old.id || '' %>" />
+        <span style="color: red"><%= errors.id ||'' %></span>
+      </p>
+      <p>
+        <label for="">Name:</label> <br />
+        <input type="text" name="name" value="<%= old.name||'' %>" />
+        <span style="color: red"><%= errors.name||'' %></span>
+      </p>
+      <p>
+        <label for="">Age:</label> <br />
+        <input type="text" name="age" value="<%= old.age||'' %>" />
+        <span style="color: red"><%= errors.age||'' %></span>
+      </p>
+      <p>
+        <label for="">Class:</label> <br />
+        <input type="text" name="class" value="<%= old.class||'' %>" />
+        <span style="color: red"><%= errors.class||'' %></span>
+      </p>
+      <button type="submit">Add Student</button>
+    </form>
+    <a href="/students">Back to student list</a>
+  </body>
+</html>

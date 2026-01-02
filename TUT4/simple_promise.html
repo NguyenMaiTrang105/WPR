@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      /* let myPromise = new Promise(function (resolve) {
+         setTimeout(() => {
+           resolve();
+         }, 5000);
+       });
+       myPromise.then(() => {
+         console.log("promise one is done");
+       });*/
+      async function simple() {
+        await new Promise((resolve) => {
+          setTimeout(() => {
+            resolve();
+          }, 5000);
+        });
+        console.log("promise one is done");
+      }
+    </script>
+  </body>
+</html>

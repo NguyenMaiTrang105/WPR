@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .card-container {
+        width: 500px;
+        height: 200px;
+        display: flex;
+        align-items: center;
+        border: 0.5em solid #698733;
+        border-radius: 1em;
+        justify-content: space-evenly;
+      }
+      .card-container img {
+        height: 70%;
+      }
+      .card-container.custom-order img:nth-child(1) {
+        order: 4;
+      }
+      .card-container.custom-order img:nth-child(2) {
+        order: 3;
+      }
+      .card-container.custom-order img:nth-child(3) {
+        order: 1;
+      }
+      .card-container.custom-order img:nth-child(4) {
+        order: 2;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card-container custom-order">
+      <img src="number-0.png" alt="" />
+      <img src="number-1.png" alt="" />
+      <img src="number-2.png" alt="" />
+      <img src="number-3.png" alt="" />
+    </div>
+  </body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Register</title>
+    <style>
+      body {
+        font-family: Arial;
+        background: #f4f4f4;
+        padding: 40px;
+      }
+      form {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        width: 300px;
+        margin: auto;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      .error {
+        color: red;
+        font-size: 0.9em;
+        margin-bottom: 5px;
+      }
+      .success {
+        color: green;
+        text-align: center;
+        margin-bottom: 15px;
+      }
+      input {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+      button {
+        width: 100%;
+        padding: 10px;
+        background: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="/register" method="POST">
+      <% if (success) { %>
+      <p class="success"><%= success %></p>
+      <% } %>
+
+      <!-- Username -->
+      <% if (errors.username) { %>
+      <p class="error"><%= errors.username %></p>
+      <% } %>
+      <input
+        type="text"
+        name="username"
+        placeholder="Username"
+        value="<%= old.username || '' %>"
+      />
+
+      <!-- Password -->
+      <% if (errors.password) { %>
+      <p class="error"><%= errors.password %></p>
+      <% } %>
+      <input type="password" name="password" placeholder="Password" value="" />
+
+      <!-- Re-enter Password -->
+      <% if (errors.re_password) { %>
+      <p class="error"><%= errors.re_password %></p>
+      <% } %>
+      <input
+        type="password"
+        name="re_password"
+        placeholder="Re-enter Password"
+        value=""
+      />
+    </form>
+    <button type="submit">Sign Up</button>
+  </body>
+</html>

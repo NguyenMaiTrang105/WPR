@@ -1,0 +1,13 @@
+<script>
+  const data = { className:"class5A", students:[ {name:"An",passed:true},
+  {name:"Binh",passed:false}, {name:"Cuc",passed:true} ] }
+</script>
+<h1>class5A</h1>
+<ul>
+  {{#each students}}
+    <li>{{name}}-
+      {{#if passed}}
+        ✔️
+      {{else}}❌
+      {{/if}}</li>
+  {{/each}}</ul>

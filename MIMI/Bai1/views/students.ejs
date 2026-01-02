@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Student List</h1>
+    <a href="/add-student">Add Student</a>
+    <table border="1" cellpadding="5" cellspacing="0">
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Class</th>
+        <th>Created At</th>
+      </tr>
+      <% students.forEach(student=>{%>
+      <tr>
+        <td><%= student.id %></td>
+        <td><%= student.name %></td>
+        <td><%= student.age %></td>
+        <td><%= student.class %></td>
+        <td><%= student.created_at.toLocaleString() %></td>
+      </tr>
+      <% }) %>
+    </table>
+  </body>
+</html>

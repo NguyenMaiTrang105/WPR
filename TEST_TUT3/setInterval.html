@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p class="text"></p>
+    <script>
+      let count = 3;
+      const text = document.querySelector(".text");
+      const time = setInterval(() => {
+        text.textContent = `${count}`;
+        count--;
+        if (count === -1) {
+          text.textContent = "Go!";
+          clearInterval(time);
+        }
+      }, 1000);
+    </script>
+  </body>
+</html>

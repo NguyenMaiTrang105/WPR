@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button class="button">Clickme</button>
+    <script>
+      function buttonExecutor(resolve, reject) {
+        let myBtn = document.querySelector("button");
+
+        myBtn.addEventListener("click", function () {
+          resolve();
+
+          console.log("clicked");
+        });
+
+        setTimeout(reject, 5000);
+      }
+
+      let betterClick = new Promise(buttonExecutor);
+
+      betterClick
+
+        .then(function () {
+          console.log("Option A");
+        })
+
+        .catch(function () {
+          console.log("Option B");
+        });
+    </script>
+  </body>
+</html>

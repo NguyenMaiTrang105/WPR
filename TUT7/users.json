@@ -1,0 +1,5 @@
+[
+  { "user": "alice", "password": "1234" },
+  { "user": "bob", "password": "password" },
+  { "user": "admin", "password": "secret" }
+]

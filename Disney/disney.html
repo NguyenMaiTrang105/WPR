@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="disney.css" />
+  </head>
+  <body>
+    <div class="Movie-Page">
+      <div class="movie-container">
+        <h2>Add Movie</h2>
+        <label for="">Movie name:</label>
+        <input id="movie" placeholder="Name:" />
+        <label for="">Release year:</label>
+        <input type="number" id="year" placeholder="ex:2023" />
+        <label for="">Featured Song:</label>
+        <input type="text" id="song" placeholder="Song" />
+        <label for="">Rotten Tomatoes:</label>
+        <input type="number" id="rating" placeholder="ex:90" />
+        <button type="button" id="moviesubmit" class="btn">Submit</button>
+        <div id="result"></div>
+      </div>
+      <div id="register-form">
+        <label for="">Username</label>
+        <input id="username-res" type="text" required placeholder="Username" />
+        <label for="">Password</label>
+        <input id="password-res" type="text" required placeholder="Password" />
+        <label for="">Re-enter pass</label>
+        <input id="re-res" type="text" required placeholder="Re-enter" />
+        <button id="register-btn" class="btn">Register</button>
+      </div>
+      <div id="login-form" style="display: none">
+        <h2>Register</h2>
+        <label for="">Username</label>
+        <input id="username-log" type="text" required placeholder="Username" />
+        <label for="">Password</label>
+        <input id="password-log" type="text" required placeholder="Password" />
+        <button id="login-btn" class="btn">Login</button>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>

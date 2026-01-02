@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #register-box {
+        display: none;
+      }
+      body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: blanchedalmond;
+      }
+      .log-b {
+        border-radius: 10px;
+        border: 2px solid pink;
+        text-align: center;
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        height: 350px;
+        width: 350px;
+      }
+      .holder input {
+        border-radius: 10px;
+        height: 30px;
+        width: 300px;
+        border: 1px solid pink;
+      }
+      .btn {
+        background-color: pink;
+        border-radius: 10px;
+        border: 0.5px solid palevioletred;
+        height: 30px;
+        width: 70px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="login-box" class="log-b">
+      <h1>LOGIN</h1>
+      <form id="login-form">
+        <div class="holder">
+          <label for="username">Username</label>
+          <input type="text" id="username" required />
+        </div>
+        <div class="holder">
+          <label for="password">Password</label>
+          <input type="text" id="password" required />
+        </div>
+        <button type="submit" class="btn">Log in</button>
+      </form>
+      <p>
+        Not have account yet ?
+        <a href="#" id="show-register">Register now</a>
+      </p>
+      <p id="login-message"></p>
+    </div>
+    <div id="register-box">
+      <form id="register-form">
+        <label for="username">Username:</label>
+        <input type="text" id="reg-username" placeholder="Username" required />
+        <label for="password">Password:</label>
+        <input type="text" id="reg-password" placeholder="Password" required />
+        <label for="reenter">Re-Enter:</label>
+        <input
+          type="text"
+          id="reg-enter"
+          placeholder="Confirm password"
+          required
+        />
+        <button type="submit">Register</button>
+      </form>
+      <p>
+        Got an account ?
+        <a href="#" id="show-login">Login now</a>
+      </p>
+      <p id="reg-message"></p>
+    </div>
+    <script src="login.js"></script>
+  </body>
+</html>
